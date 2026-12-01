@@ -10,6 +10,7 @@ dist/
 *.exe
 *.pkg
 
+<<<<<<< HEAD
 # Additional local artifacts
 *.py[cod]
 .pytest_cache/
@@ -25,3 +26,6 @@ htmlcov/
 *.pyd
 Thumbs.db
 .DS_Store
+=======
+PumpEnergySolver_Debug.spec
+>>>>>>> da48bad (Update executable build configuration for v1.0.1)
